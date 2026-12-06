@@ -322,6 +322,7 @@ updateDisplay();
 
 
 ## OUTPUT
+![alt text](<screenshot/Screenshot 2026-12-06 135338.png>)
 
 
 ## RESULT
