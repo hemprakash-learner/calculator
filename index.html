@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midnight Glow Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <h1>Calculator</h1>
+
+    <section class="screen" aria-live="polite">
+      <div id="expression" class="expression"></div>
+      <div id="display" class="display">0</div>
+    </section>
+
+    <section class="buttons">
+      <button class="utility" data-action="clear">C</button>
+      <button class="utility" data-action="delete">DEL</button>
+      <button class="operator" data-action="operator" data-value="/">÷</button>
+      <button class="operator" data-action="operator" data-value="*">×</button>
+
+      <button data-action="digit" data-value="7">7</button>
+      <button data-action="digit" data-value="8">8</button>
+      <button data-action="digit" data-value="9">9</button>
+      <button class="operator" data-action="operator" data-value="-">−</button>
+
+      <button data-action="digit" data-value="4">4</button>
+      <button data-action="digit" data-value="5">5</button>
+      <button data-action="digit" data-value="6">6</button>
+      <button class="operator" data-action="operator" data-value="+">+</button>
+
+      <button data-action="digit" data-value="1">1</button>
+      <button data-action="digit" data-value="2">2</button>
+      <button data-action="digit" data-value="3">3</button>
+      <button class="equals" data-action="equals">=</button>
+
+      <button class="zero" data-action="digit" data-value="0">0</button>
+      <button data-action="decimal">.</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
